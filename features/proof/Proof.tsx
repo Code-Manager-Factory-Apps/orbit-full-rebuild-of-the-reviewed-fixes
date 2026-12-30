@@ -265,7 +265,7 @@ export function Proof({ d, t = 0, guides = [], highlight, crop }: Props) {
         {resolved.fx === 'extrusion' && <path fill="none" stroke="#e4fc67" className="proof-light" d="M60 45h22" transform={`rotate(${resolved.p.light} 60 45)`} />}
         {resolved.fx === 'cylinder' && <path fill="none" stroke="#283dd5" className="proof-silhouette" d="M240 65A115 115 0 0 1 240 295" />}
         {!ready && (
-          <text className="proof-status" x="240" y="180" textAnchor="middle" dir={resolved.mode === 'ar' ? 'rtl' : 'ltr'}>
+          <text className="proof-status" x="240" y="180" textAnchor="middle" direction={resolved.mode === 'ar' ? 'rtl' : 'ltr'}>
             {resolved.mode === 'ar' ? 'جارٍ تشكيل النص…' : 'Shaping…'}
           </text>
         )}
